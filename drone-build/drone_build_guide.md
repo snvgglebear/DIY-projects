@@ -1,6 +1,5 @@
 # Open-Source Camera Drone — Complete Build Guide
 
-**Version:** 1.7
 **Date:** August 2026
 **Build Time:** 8–12 hours (excluding 3D print time)
 **Skill Level:** Intermediate (basic soldering and assembly required)
@@ -32,9 +31,9 @@ This guide walks through building a fully open-source, 5" camera drone with an e
 - Flight controller: Holybro Pixhawk 6C/6X
 - Firmware: ArduPilot or PX4
 - Frame: 5" enclosed cage, PETG or Nylon-CF
-- Motors/ESC: T-Motor Velox 2207 1700KV + 55A BLHeli_32 (lower-KV variant available for extended flight time — see §11)
+- Motors/ESC: T-Motor Velox 2207 1700KV + 55A AM32 4-in-1 ESC (lower-KV variant available for extended flight time — see §11)
 - Battery: 6S 1300–1500mAh LiPo (Li-ion swap available for extended flight time — see §11)
-- Camera: Action cam (GoPro Session / DJI Osmo Action), optional Holybro A8 Mini gimbal (skippable in favor of a lighter fixed mount — see §11)
+- Camera: Action cam (GoPro HERO / DJI Osmo Action 5 Pro), optional SIYI A8 Mini gimbal (skippable in favor of a lighter fixed mount — see §11)
 - Optional: FPV camera + VTX + goggles for a live first-person video feed (see §10)
 
 ---
@@ -65,7 +64,7 @@ This guide walks through building a fully open-source, 5" camera drone with an e
 
 ## 3D Printed Frame Assembly
 
-> ✅ **Printer note:** With a 600×600×600mm build volume, a 5" frame's full part set (arms, ducts, center plate, and any add-on brackets) fits easily on a single build plate, so everything prints in one job regardless of which design you pick. Earlier versions of this guide described the frame as a single-piece "unibody" print — that didn't hold up against the real caged/ducted 5" frame designs verified in purchase list §2. All three options there are multi-part (arms, center plate, and duct sections that bolt together), not one continuous piece; what the large bed buys you is printing all of those parts together in one job instead of splitting the run or outsourcing.
+> ✅ **Printer note:** With a 600×600×600mm build volume, a 5" frame's full part set (arms, ducts, center plate, and any add-on brackets) fits easily on a single build plate, so everything prints in one job regardless of which design you pick. All three frame options in purchase list §2 are multi-part (arms, center plate, and duct sections that bolt together), not one continuous piece; what the large bed buys you is printing all of those parts together in one job instead of splitting the run or outsourcing.
 
 1. **Pick and download a frame design** from purchase list §2 — Option A or B (both replicas of the Lumenier QAV-PRO Whoop 5" caged cinewhoop frame, modeled independently by two different designers) or Option C (a distinct, free 3-part ducted design). All three fit comfortably within your printer's bed with room to spare; lay out every part of whichever design you pick on one plate to print it in a single job.
    - **Fewer, larger parts?** A search specifically for a real, enclosed/ducted 5" cage design purpose-built with fewer, larger parts didn't turn up a match — the closest hit, ARS-5, is a well-known "few parts" printable 5" frame, but it's an open racing frame without propeller guards, so it doesn't meet this build's enclosed-cage spec. Option C is already the leanest of the three verified options at just 3 parts. If you want to go further, `drone_frame_merge_guide.md` walks through merging Option A's pieces yourself in Onshape (Option A is used there since it includes a STEP file — a much more reliable starting point for a boolean merge than Option C's STL-only files).
@@ -73,7 +72,7 @@ This guide walks through building a fully open-source, 5" camera drone with an e
 3. **Bed adhesion for large multi-part layouts:** Use a brim or raft given how much of the bed is covered, and make sure your bed is leveled across its full working area — large flat sections and tightly-packed parts are more prone to edge warping than a single small part would be.
 4. **Post-processing:** Remove supports, clean up motor mount holes, and lightly sand any layer lines. Test-fit the arm-to-center-plate and duct-section joints before final assembly — these are multi-part designs, so joint fit matters here, unlike it would for a true single-piece print.
 5. **Assemble the cage:** Bolt the arms, center plate, and duct sections together using your chosen design's joint hardware (see purchase list §2), then attach the top plate (if separate) and any add-on brackets (camera mount, GPS mast). Leave the top plate off until electronics are installed.
-   - **Retaining the gimbal mount:** Options A and B are replicas of a frame with a modular cinema camera mount confirmed compatible with gimbals — good odds it also fits the Holybro A8 Mini (55×55×70mm, four M2.5×8mm mounting screws), but test-fit before committing since replica prints can vary slightly from the original. Option C has no confirmed gimbal provision in its design. If your chosen frame doesn't have a compatible mount point and you want to keep the gimbal rather than go to a fixed mount (§11), print a simple custom adapter plate — drilled for the A8 Mini's 4× M2.5 mounting holes on one side and your frame's existing standoff pattern on the other — instead of losing gimbal capability.
+   - **Retaining the gimbal mount:** Options A and B are replicas of a frame with a modular cinema camera mount confirmed compatible with gimbals — good odds it also fits the SIYI A8 Mini (55×55×70mm, four M2.5×8mm mounting screws), but test-fit before committing since replica prints can vary slightly from the original. Option C has no confirmed gimbal provision in its design. If your chosen frame doesn't have a compatible mount point and you want to keep the gimbal rather than go to a fixed mount (§11), print a simple custom adapter plate — drilled for the A8 Mini's 4× M2.5 mounting holes on one side and your frame's existing standoff pattern on the other — instead of losing gimbal capability.
 6. **Mount motors:** Thread motors onto each arm mount using the included screws + threadlocker. Confirm motor rotation direction against your ESC/firmware motor map before final tightening.
 
 ---
@@ -233,11 +232,11 @@ Aim for roughly 2–2.5:1 total thrust-to-weight for an endurance cruiser, versu
 - **Expectation setting on the cage:** a shrouded rotor *can* outperform an open one, but only with tight tip clearance (roughly 1–2% of radius) and a proper diffuser profile. Printed cinewhoop ducts generally have looser clearance than that and add mass, so an enclosed 5" is usually somewhat *less* efficient than an open-prop quad on the same propellers. Propeller choice here is worth on the order of 10–15%; the battery change in #1 and the payload decision in #3 are the larger numbers. The enclosed cage is a stated requirement of this build (see `drone_requirements_summary.md`), so this is a constraint to plan around, not a reason to change course — just don't expect propellers alone to move flight time much.
 
 ### 3. Payload: Skip the Gimbal, Use the Fixed Camera Mount — or Retain It
-Mount the action camera (GoPro Session / DJI Osmo Action) directly on the rigid 3D-printed camera bracket (already included in the frame print, §3, and in the parts list at purchase list §6) instead of the Holybro A8 Mini 3-axis gimbal. This removes the gimbal's ~130–180g and its full cost from the build.
+Mount the action camera (GoPro HERO / DJI Osmo Action 5 Pro) directly on the rigid 3D-printed camera bracket (already included in the frame print, §3, and in the parts list at purchase list §6) instead of the SIYI A8 Mini 3-axis gimbal. This removes the gimbal's ~130–180g and its full cost from the build.
 
 > **Note on the mount:** with the gimbal skipped, footage stabilization falls back entirely to the action camera's built-in electronic stabilization (GoPro HyperSmooth / DJI RockSteady) rather than mechanical gimbal stabilization. This is noticeably softer for smooth panning/tilting shots but is fine for straight cruise footage — a reasonable tradeoff if flight time and build simplicity matter more than gimbal-smooth video.
 
-**If you'd rather keep the gimbal, that's still the default** — the Holybro A8 Mini stays in the parts list (purchase list §6) with nothing else to change. Gimbal-mount compatibility depends on which frame option you picked in §3: Options A and B (Lumenier QAV-PRO Whoop 5" replicas) have a modular cinema mount with good odds of fitting the A8 Mini directly — test-fit first. Option C has no confirmed gimbal provision, so retaining the gimbal on that frame means printing the custom adapter plate described in §3 step 5. Either way, this is a parts-list/mount decision, not a frame redesign.
+**If you'd rather keep the gimbal, that's still the default** — the SIYI A8 Mini stays in the parts list (purchase list §6) with nothing else to change. Gimbal-mount compatibility depends on which frame option you picked in §3: Options A and B (Lumenier QAV-PRO Whoop 5" replicas) have a modular cinema mount with good odds of fitting the A8 Mini directly — test-fit first. Option C has no confirmed gimbal provision, so retaining the gimbal on that frame means printing the custom adapter plate described in §3 step 5. Either way, this is a parts-list/mount decision, not a frame redesign.
 
 Combined, these three changes stack: a lighter payload, a more efficient motor/prop draw, and a higher energy-density battery. None require frame changes beyond the prop clearance check in #2.
 
@@ -278,6 +277,5 @@ Combined, these three changes stack: a lighter payload, a more efficient motor/p
 
 ---
 
-**Document Version:** 1.7
 **Last Updated:** August 2026
 **Companion Documents:** `drone_purchase_list.md`, `drone_frame_merge_guide.md`, `drone_kit_alternatives.md`, `drone_lora_still_image_uplink.md`, `drone_requirements_summary.md`

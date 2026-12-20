@@ -1,6 +1,5 @@
 # Drone Kit Alternatives — Hybrid Approach
 
-**Version:** 1.0
 **Date:** August 2025
 **Applies to:** `drone_purchase_list.md` §1 (Flight Controller & Core Electronics)
 **Companion Documents:** `drone_build_guide.md`, `drone_purchase_list.md`, `drone_frame_merge_guide.md`, `drone_lora_still_image_uplink.md`
@@ -40,13 +39,13 @@ No commercial kit currently bundles this build's two defining requirements toget
 ### Telemetry sub-decision
 
 The kit's bundled SiK radio and the purchase list's MicoAir LR900-F both do the same job — MAVLink telemetry to your ground station — but they aren't equivalent. SiK is the older, simpler, shorter-range option; LR900-F was chosen for this build specifically for better range/reliability. Two paths:
-- **Keep LR900-F** (buy it separately per §3, skip using the kit's SiK radio) — preserves the build's original telemetry range spec.
-- **Use the kit's SiK radio instead** — saves the §3 telemetry line item cost, at the cost of shorter-range/less-reliable telemetry than originally speced.
+- **Keep LR900-F** (buy it separately per §3, skip using the kit's SiK radio) — preserves the build's telemetry range spec.
+- **Use the kit's SiK radio instead** — saves the §3 telemetry line item cost, at the cost of shorter-range/less-reliable telemetry than the purchase list's LR900-F.
 
 ## Integration Notes
 
 - **PDB gap:** switching from a 4-in-1 ESC (which typically includes its own power distribution) to 4 individual ESCs means the PM06 power module alone likely isn't enough to distribute battery power to all four ESCs — budget for a small separate PDB or plan to wire the ESCs in parallel directly off the battery leads.
-- **ESC headroom:** 20A per motor is well below the 55A 4-in-1 originally specced. That's normally fine for a light open racer, but this build carries a heavier enclosed cage plus a camera/gimbal payload — verify the 20A rating actually covers your motor's max draw at 6S before flying, not just "6S compatible" on the label.
+- **ESC headroom:** 20A per motor is well below the purchase list's 55A 4-in-1. That's normally fine for a light open racer, but this build carries a heavier enclosed cage plus a camera/gimbal payload — verify the 20A rating actually covers your motor's max draw at 6S before flying, not just "6S compatible" on the label.
 - **Motor KV conflict:** the kit's 2207 KV1950 motors are *higher* KV than this build's 1700KV baseline — the opposite direction from the lower-KV endurance optimization in `drone_build_guide.md` §11. If flight time matters to you, the kit's bundled motors work against that goal; you'd need to source lower-KV motors separately, giving up some of the kit's cost advantage.
 - **Prop clearance:** whichever motor/prop combo you end up with (kit's or your own), re-check it against the duct clearance of whichever frame option (A/B/C) you printed, per `drone_build_guide.md` §11 item 2.
 
@@ -67,6 +66,5 @@ This is a savings estimate for that specific slice of the parts list only — fr
 
 ---
 
-**Document Version:** 1.0
 **Last Updated:** August 2025
 **Companion Documents:** `drone_build_guide.md`, `drone_purchase_list.md`, `drone_frame_merge_guide.md`, `drone_lora_still_image_uplink.md`
