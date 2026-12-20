@@ -178,7 +178,6 @@ since exact listings churn.
 
 - Voron 2.4 fastener kit — 3D Lab Tech: <https://www.3dlabtech.ca/product/voron-2-4-fasteners-kit/>
 - Voron fastener kits — DFH: <https://dfh.fm/products/voron-v0-fasteners-kit>
-- All-in-one Voron-compatible screw kit — Amazon: <https://www.amazon.com/dp/B0GXFGZX9X>
 
 **Heat-set inserts (M3 × D5 × L4 — "Voron spec")**
 
