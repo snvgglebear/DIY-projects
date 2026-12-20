@@ -43,6 +43,13 @@ Flat-roof-mounted Meshtastic mesh node with vertically separated antennas,
 
 - [Bill of materials](meshtastic-mesh/meshtastic_bom.md) — radios, antennas, digital TV antenna add-on, power system, mounting and cabling
 
+### Basement dust collection
+
+A 2 in PVC trunk and cyclone that connect an existing shop vac to the table
+saw, miter saw, cordless tools and a swing arm over the work table.
+
+- [Shop vac plan](dust-collection/shop_vac_dust_collection_plan.md) — layout, parts list with prices, DIY gates, build notes and measurements still needed
+
 ### Link collection bot
 
 A Discord/Twilio bot that files a submitted link + category into a links

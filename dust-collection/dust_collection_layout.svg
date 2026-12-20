@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="sans-serif" font-size="14" fill="#222">
+  <title>Basement dust collection layout, wall view</title>
+  <rect width="1000" height="480" fill="#fff"/>
+  <!-- 40 px per foot: floor y=400, ceiling y=80 -->
+  <g stroke="#888" stroke-width="3"><path d="M20 80H980M20 400H980"/></g>
+  <text x="24" y="70" fill="#555">Ceiling, about 8 ft</text>
+  <text x="24" y="420" fill="#555">Floor</text>
+
+  <!-- tools -->
+  <g fill="#e3e7ee" stroke="#555" stroke-width="2">
+    <rect x="35" y="325" width="70" height="75" rx="10"/>
+    <path d="M150 290h50l-14 50h-22z"/>
+    <rect x="152" y="340" width="46" height="60"/>
+    <rect x="265" y="325" width="90" height="75"/>
+    <rect x="465" y="325" width="90" height="75"/>
+    <rect x="695" y="320" width="64" height="30" rx="6"/>
+    <path d="M830 290h140v12h-12v98h-10v-98h-96v98h-10v-98h-12z"/>
+  </g>
+
+  <!-- flexible hose -->
+  <g fill="none" stroke="#777" stroke-width="7" stroke-dasharray="5 3">
+    <path d="M175 290C175 255 70 265 70 325"/>
+    <path d="M310 298V325M510 298V325"/>
+    <path d="M727 216C727 260 750 270 727 320"/>
+    <path d="M840 216H935V272"/>
+  </g>
+  <path d="M840 208H945" stroke="#8a5a2b" stroke-width="6"/>
+
+  <!-- PVC -->
+  <g fill="none" stroke="#2f6db5" stroke-width="10" stroke-linejoin="round">
+    <path d="M195 300H215V240H600V94H840V200"/>
+    <path d="M285 240L310 265V290M485 240L510 265V290M702 94L727 119V200"/>
+  </g>
+
+  <!-- gates -->
+  <g fill="#e8710a"><rect x="297" y="284" width="26" height="14"/><rect x="497" y="284" width="26" height="14"/><rect x="714" y="200" width="26" height="14"/><rect x="827" y="200" width="26" height="14"/></g>
+
+  <g text-anchor="middle">
+    <text x="70" y="438">Shop vac</text><text x="175" y="438">Cyclone + bucket</text>
+    <text x="310" y="438">Table saw</text><text x="510" y="438">Miter saw</text>
+    <text x="727" y="370">Cordless tools</text><text x="900" y="438">Work table</text>
+    <text x="905" y="195">Swing arm</text>
+    <text x="408" y="226">Wall run, about 10 ft (about 4 ft up)</text>
+    <text x="720" y="70">Ceiling run, about 6 ft</text>
+  </g>
+  <text x="588" y="160" text-anchor="end">Riser, about 4 ft</text>
+
+  <g font-size="13"><path d="M330 463h30" stroke="#2f6db5" stroke-width="10"/><text x="368" y="468">2 in PVC</text>
+  <path d="M460 463h30" stroke="#777" stroke-width="7" stroke-dasharray="5 3"/><text x="498" y="468">Flexible hose</text>
+  <rect x="610" y="456" width="26" height="14" fill="#e8710a"/><text x="644" y="468">Gate</text></g>
+</svg>
