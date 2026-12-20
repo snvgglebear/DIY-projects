@@ -90,7 +90,7 @@ single dashboard to log into and jump off to any app on the home server.
   (may need NPM to strip those headers per-service), UI feels dated, project
   momentum has slowed relative to Homepage.
 - **Deploy**: single Docker container.
-- **Links**: [Site](https://organizr.app/) · [GitHub](https://github.com/causefx/Organizr)
+- **Links**: [Docs](https://docs.organizr.app/) · [GitHub](https://github.com/causefx/Organizr)
 
 ### 6. Flame
 
