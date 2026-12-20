@@ -1,12 +1,7 @@
 # Skylight-Linked Bathroom Vent Fan — Purchase List
 
-**Version:** 2.1
 **Date:** August 2026
 **Companion Document:** `skylight_vent_fan_guide.md`
-
-> **v2.1 changelog** — Added **§3b, louver position sensing**: keep the louver manual and add a switch that reports whether it's open. It's the recommended starting point (guide §12) — about a sixth the cost of motorizing, no linkage coupling to solve, and as a fan interlock it makes the no-ductwork Path A defensible. §3 (actuator) is now presented as the later upgrade rather than the default. Budget table reworked around three build tiers.
-
-> **v2.0 changelog** — Rebuilt for the actual hardware: a fixed-glass roof ventilator with a chain-operated side louver. **Removed:** rain sensor, roof cap and flashing, chain actuators, DPDT relay logic, timer relays, skylight replacement options. **Added:** spring-return damper actuator, 24VAC transformer, wall cap. Budget drops roughly $250–400 and the roofer line item disappears.
 
 > **On prices:** figures below are indicative ranges to help you budget, not quotes. Only items marked ✓ had a price confirmed at research time. Verify everything at purchase.
 
@@ -33,9 +28,9 @@
 
 | Item | Why | Approx. | Link |
 |---|---|---|---|
-| **Panasonic VTX600L Atmosphere Vortex inline fan, 6" duct** (~257 CFM @ 0.2" SP) | Remote-mount, so nothing bulky sits in the clear panel. Panasonic's suggested replacement for the WhisperLine FV-20NLF1, which was discontinued in June 2024. Speed-controllable, and you'll want to turn it down because it's well over the 80–160 CFM target. The WhisperLine had an insulated housing; check the VTX submittal sheet for this one, and if it isn't insulated, keep the duct insulated and mount the fan where any condensate can drain | $210–240 | [Panasonic](https://iaq.na.panasonic.com/ventilation/atmosphere-inline-fans/vtx600l-6-inch) · [F.W. Webb](https://www.fwwebb.com/product/Panasonic/Fan-Blower/VTX600L/1211236) · [Ferguson](https://www.ferguson.com/product/panasonic-atmosphere-vortex-powerfan-l-series-6-in.-278-cfm-in-line-ventilation-duct-fan-panvtx600l/10216871.html) |
-| *Alternative:* **Panasonic VTX400**, 4" duct | Same VTX family, sold as the replacement for the discontinued FV-10NLF1. Goes with a 4" wall cap without a reducer, but you'd need the 4" grille kit (FV-NLF04G) instead of the 6" one | $180–230 | [Panasonic Atmosphere fans](https://iaq.na.panasonic.com/ventilation/atmosphere-inline-fans) |
-| **Panasonic FV-NLF06G single-inlet install kit** (now sold as the "Atmosphere Accessory Kit, 6\" Duct") | The ceiling grille + metal plate + 6" duct adapter that terminates the fan at your clear panel | $38–50 | [Panasonic](https://iaq.na.panasonic.com/ventilation/accessories/atmosphere-accessory-kit-6-inch-duct) · [SupplyHouse](https://www.supplyhouse.com/Panasonic-FV-NLF06G-Panasonic-Installation-Kit-for-In-line-Fans-ERVs-6-Duct-Single-Inlet-with-Grille-FV-NLF06G) |
+| **Panasonic VTX600L Atmosphere Vortex inline fan, 6" duct** (~257 CFM @ 0.2" SP) | Remote-mount, so nothing bulky sits in the clear panel. Speed-controllable, and you'll want to turn it down because it's well over the 80–160 CFM target. Check the VTX submittal sheet for housing insulation; if it isn't insulated, keep the duct insulated and mount the fan where any condensate can drain | $210–240 | [Panasonic](https://iaq.na.panasonic.com/ventilation/atmosphere-inline-fans/vtx600l-6-inch) · [F.W. Webb](https://www.fwwebb.com/product/Panasonic/Fan-Blower/VTX600L/1211236) · [Ferguson](https://www.ferguson.com/product/panasonic-atmosphere-vortex-powerfan-l-series-6-in.-278-cfm-in-line-ventilation-duct-fan-panvtx600l/10216871.html) |
+| *Alternative:* **Panasonic VTX400**, 4" duct | Same VTX family. Goes with a 4" wall cap without a reducer, but you'd need the 4" grille kit (FV-NLF04G) instead of the 6" one | $180–230 | [Panasonic Atmosphere fans](https://iaq.na.panasonic.com/ventilation/atmosphere-inline-fans) |
+| **Panasonic FV-NLF06G single-inlet install kit** ("Atmosphere Accessory Kit, 6\" Duct") | The ceiling grille + metal plate + 6" duct adapter that terminates the fan at your clear panel | $38–50 | [Panasonic](https://iaq.na.panasonic.com/ventilation/accessories/atmosphere-accessory-kit-6-inch-duct) · [SupplyHouse](https://www.supplyhouse.com/Panasonic-FV-NLF06G-Panasonic-Installation-Kit-for-In-line-Fans-ERVs-6-Duct-Single-Inlet-with-Grille-FV-NLF06G) |
 | **⭐ Wall cap w/ backdraft damper, 4"** — metal hooded | **The item that replaces the whole roof-penetration scope.** Cuts into a non-louvered face of the metal box. Metal over plastic here — it's an exposed rooftop location | $20–45 | [Lambro 344S aluminum, spring damper](https://www.supplyhouse.com/Lambro-Industries-344S-4-Aluminum-Preferred-Hood-Wall-Vent) · [Lambro 4" galvanized w/ damper + screen](https://www.tractorsupply.com/tsc/product/lambro-4-in-26-gauge-galvanized-steel-wall-exhaust-hood-bath-fan-vent-with-damper-wire-mesh-screen-and-11-in-pipe-6041050) · [FAMCO wall vents](https://www.famcomfg.com/products/wall-vents/) · [Lambro wall caps](https://www.lambro.net/hvac-components/wall-caps/) |
 | *If you keep the run at 6":* **6" wall cap w/ damper** | Better airflow, no reducer. Check you have the flat wall area for the flange | $30–55 | [FAMCO](https://www.famcomfg.com/products/wall-vents/) · [Lambro](https://www.lambro.net/hvac-components/wall-caps/) |
 | **Insulated flexible duct, 6" (and/or 4"), R-6 or better** | Required through unconditioned space; prevents drip-from-the-ceiling | $30–60 | Home Depot / Lowe's HVAC aisle |
@@ -44,7 +39,7 @@
 
 **Sizing:** 50 CFM is the code minimum for intermittent bathroom exhaust; ~1 CFM per sq ft of floor is the working rule. The light well adds volume the rule doesn't count — target **80–160 CFM**.
 
-**Not needed anymore:** roof cap (Broan 636 / RVK1A / 634M), roofing sealant for a roof cut, and roofer labor. The wall cap replaces all of it.
+**Not needed:** roof cap (Broan 636 / RVK1A / 634M), roofing sealant for a roof cut, and roofer labor. The wall cap replaces all of it.
 
 ---
 
@@ -83,7 +78,7 @@ The whole control system is two parts. **Do not order the actuator until you've 
 | **Indicator LED + 24V pilot lamp** *(optional)* | Wired to the LF24-S aux switch — at-a-glance confirmation the louver actually opened | $10–20 | Amazon |
 | **Penetrox / anti-seize + light machine oil** | For freeing and lubricating hundred-year-old louver pivots before motorizing | $10–20 | Home Depot |
 
-**Not needed anymore:** rain sensor (~$30–60), 24V chain actuators (~$70–200), 24V DC power supply, DPDT relay + socket, delay-on-make timer, off-delay timer. The spring-return actuator makes every one of those redundant.
+**Not needed:** rain sensor (~$30–60), 24V chain actuators (~$70–200), 24V DC power supply, DPDT relay + socket, delay-on-make timer, off-delay timer. The spring-return actuator makes every one of those redundant.
 
 ---
 
@@ -106,7 +101,7 @@ The whole control system is two parts. **Do not order the actuator until you've 
 | Item | Why | Approx. | Link |
 |---|---|---|---|
 | **18/2 thermostat wire** (18/4 if using both SPDT contacts) | Sensor on the roof, electronics indoors. Run it down the shaft | $12–20 | Home Depot |
-| **Shelly i4 Gen3** (or **i4 DC Gen3** for 5–24V DC power) | Four dry-contact inputs, WiFi, native Home Assistant integration. Covers the louver sensor with three inputs to spare. Replaces the Shelly Plus i4, which Shelly has discontinued | $25–35 | [Shelly](https://www.shelly.com/products/shelly-i4-gen3) · [Docs](https://us.shelly.com/blogs/documentation/shelly-i4-gen3) |
+| **Shelly i4 Gen3** (or **i4 DC Gen3** for 5–24V DC power) | Four dry-contact inputs, WiFi, native Home Assistant integration. Covers the louver sensor with three inputs to spare | $25–35 | [Shelly](https://www.shelly.com/products/shelly-i4-gen3) · [Docs](https://us.shelly.com/blogs/documentation/shelly-i4-gen3) |
 | **24V pilot lamp / indicator LED** | The no-software version — a light by the switch telling you the louver is open | $10–20 | Amazon / Home Depot |
 | **24VAC or 24VDC transformer, Class 2** | Only if you're driving a pilot lamp or interlock relay without a Shelly | $20–35 | Home Depot / HVAC supply |
 | **⚠ 24V relay, contacts rated for the fan load** | **Required on Path A.** Do not switch 120V fan current through a magnetic reed contact — they're rated for small signal loads. Let the sensor drive the relay and the relay carry the fan | $15–30 | Amazon / any electrical supply |
@@ -125,13 +120,13 @@ Not required — §3 fully meets the stated requirement. Worth it only if you al
 
 | Item | Why | Approx. | Link |
 |---|---|---|---|
-| **Shelly 1 / 1PM Gen3** (successors to the Plus 1 / 1PM) | On the fan circuit. Switches line voltage, which is what it's designed for | $20–30 | [Shelly 1PM Gen3](https://www.shelly.com/products/shelly-1pm-gen3) · [HA integration](https://www.home-assistant.io/integrations/shelly/) |
+| **Shelly 1 / 1PM Gen3** | On the fan circuit. Switches line voltage, which is what it's designed for | $20–30 | [Shelly 1PM Gen3](https://www.shelly.com/products/shelly-1pm-gen3) · [HA integration](https://www.home-assistant.io/integrations/shelly/) |
 | **Humidity sensor** (Shelly H&T, Aqara, or Zigbee equivalent) | Auto-run on humidity rather than only the wall switch — the upgrade you'd actually notice daily | $20–40 | Various |
 | **Home Assistant host** (Green, Yellow, or a Pi) | Only if you don't already run it | $0–130 | [home-assistant.io](https://www.home-assistant.io/) |
 
 Gets you: humidity triggering, a 10-minute run-on after the shower, a cold-weather skip that runs the fan without opening the louver, and (paired with the LF24-S aux switch) an alert when the louver doesn't reach open.
 
-> **No Shelly 2PM, no cover mode, no dry-contact wrangling.** That was all v1.0 scaffolding for reversing a DC actuator. A spring-return unit needs one switched circuit.
+> **No Shelly 2PM, no cover mode, no dry-contact wrangling.** Those are only needed for reversing a DC actuator. A spring-return unit needs one switched circuit.
 
 ---
 
@@ -207,7 +202,7 @@ Gets you: humidity triggering, a 10-minute run-on after the shower, a cold-weath
 | *Add a stiffer actuator + linkage kit if the louver needs it* | +$150 – $250 |
 | *Add an electrician for the branch circuit, if you'd rather not* | +$300 – $600 |
 
-**No roofer line item in any tier.** That's the single biggest change from v1.0 — the wall cap in the metal box replaces a roof penetration, which was carrying $400–1,000 of contractor scope and most of the project's risk.
+**No roofer line item in any tier.** The wall cap in the metal box replaces a roof penetration, which would carry $400–1,000 of contractor scope and most of the project's risk.
 
 **The §3b tier isn't a downgrade, it's a staging decision.** Guide §12 lays out the reasoning: it costs a sixth as much, installs in an hour, removes the project's one genuinely uncertain component, and tells you over a season whether manual chain operation actually bothers you — with nothing wasted if you later decide it does.
 
