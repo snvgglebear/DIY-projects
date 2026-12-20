@@ -1,14 +1,9 @@
 # Skylight-Linked Bathroom Vent Fan — Design Guide
 
-**Version:** 2.1
 **Date:** August 2026
 **Subject:** 24" × 32" glazed roof ventilator with a chain-operated side louver, over a bathroom light well (Philadelphia row house)
 **Goal:** Mount an exhaust fan in the ceiling opening below the skylight, fill the rest of the opening with clear plastic so daylight still comes through, and link the louver's state to the fan.
 **Companion Document:** `skylight_vent_fan_purchase_list.md`
-
-> **v2.1 changelog** — Added §7, **sensing the louver instead of moving it**. Keeping the louver manual and adding a position sensor is a legitimate alternative to motorizing, not a lesser one: it removes the project's single most uncertain component (the actuator-to-linkage coupling), costs about a sixth as much, and — used as a fan interlock — rescues the no-ductwork Path A that §3 otherwise argues against. §12's recommendation now presents this as a staged build rather than a straight either/or.
->
-> **v2.0 changelog** — Revised after learning the actual configuration: a **fixed** frosted glass top on a vertical metal box, with a **hinged metal louver in the vertical side wall** as the operable element, and confirmed by testing that rain does not enter when open. This is a different (and considerably more favorable) machine than the hinged-sash skylight v1.0 assumed. Three consequences: the rain sensor is gone; the roof penetration is probably gone too; and the control system collapses to one part.
 
 ---
 
@@ -41,9 +36,9 @@ What you're describing is a **glazed roof ventilator** — a vertical sheet-meta
 
 In Philadelphia and Baltimore row houses this was usually **local sheet-metal shop work**, not a catalog product. Galvanized or terne-coated steel, soldered seams, wire or obscure glass, fabricated to fit whatever hole was in that particular roof. That's why it's 24 × 32 — a non-standard size matching no manufacturer's catalog. The [Philadelphia Rowhouse Manual](https://www.phila.gov/media/20190521124726/Philadelphia_Rowhouse_Manual.pdf) is the best general reference on this housing stock's roof assemblies.
 
-**This is why my v1.0 guess (Ventarama) was wrong.** Ventarama and the VELUX/CrystaLite family all use a *hinged glazed sash* — the glass itself lifts. Yours doesn't; the glass is fixed and a separate metal louver does the work. Different machine entirely.
+**It isn't a Ventarama, VELUX, or CrystaLite.** Those all use a *hinged glazed sash* — the glass itself lifts. Yours doesn't; the glass is fixed and a separate metal louver does the work. Different machine entirely.
 
-### What's still true from v1.0
+### The chains
 
 **The two chains are almost certainly one continuous loop over a sprocket or pulley.** Pull one strand, the sprocket rotates and drives the louver's linkage arm open; pull the other, it drives closed. Confirm by grabbing both strands and pulling in opposite directions — if they fight each other, it's a loop. That detail matters for both §6 and §7: a rotating shaft is what an actuator wants to grab, and a moving arm is what a sensor wants to watch.
 
@@ -59,9 +54,9 @@ In Philadelphia and Baltimore row houses this was usually **local sheet-metal sh
 
 ## 2. Why This Configuration Is Good News
 
-Genuinely — a better starting point than the hinged-sash skylight v1.0 assumed.
+Genuinely — a better starting point than a typical hinged-sash skylight.
 
-| | Hinged glazed sash (v1.0 assumption) | **Your louvered ventilator** |
+| | Typical hinged glazed sash | **Your louvered ventilator** |
 |---|---|---|
 | Rain when open | Real risk; rain sensor mandatory | **Not an issue** — you've tested it, and the geometry explains why |
 | What moves | Heavy glazed sash, 25–40 lb | Light metal louver on a shaft |
@@ -70,7 +65,7 @@ Genuinely — a better starting point than the hinged-sash skylight v1.0 assumed
 | Actuator sizing | Marginal; cheap units underpowered | Trivial — it's a damper |
 | Fail-safe on power loss | Stays wherever it was | **Spring closes it** (§6), or sensor blocks the fan (§7) |
 
-**On the rain:** your testing matches the physics. The louver sits in a *vertical* face, shielded by the overhanging sloped glass, and louver blades are angled specifically to shed water outward — the same reason a louvered penthouse works as a weather-protected intake on a commercial roof. So **no rain sensor.** In v1.0 that was the most failure-prone component and the reason for half the control complexity. It's simply gone.
+**On the rain:** your testing matches the physics. The louver sits in a *vertical* face, shielded by the overhanging sloped glass, and louver blades are angled specifically to shed water outward — the same reason a louvered penthouse works as a weather-protected intake on a commercial roof. So **no rain sensor.** On a hinged-sash skylight that would be the most failure-prone component and the reason for half the control complexity. Here you don't need one.
 
 Two caveats I'll note once and drop, since you've tested it: hard wind-driven rain and blowing snow behave differently from ordinary rain, and snow can pack a louver and freeze it shut. Neither changes the design. If it ever *does* freeze shut, §3's recommendation means the fan keeps working anyway.
 
@@ -84,7 +79,7 @@ Two caveats I'll note once and drop, since you've tested it: hard wind-driven ra
 
 **A sealed sheet-metal box is the worst possible condensing surface.** Uninsulated metal at outdoor temperature, shower steam pumped into it, glass on top. If the louver is shut — actuator dead, linkage frozen, breaker off, or you simply forgot — every bit of that moisture condenses on the inside of the box and runs back down the light well onto your new clear panel. You'd find out about it as drips, in January.
 
-**But you have an option v1.0 didn't:** the box's vertical wall is already an exterior wall standing above the roof. That's a far better place to terminate a duct than a roof cut.
+**But you have a better option:** the box's vertical wall is already an exterior wall standing above the roof. That's a far better place to terminate a duct than a roof cut.
 
 | | **Path A — Box as plenum** | **Path B — Duct to a wall cap (recommended)** |
 |---|---|---|
@@ -128,9 +123,9 @@ Two caveats I'll note once and drop, since you've tested it: hard wind-driven ra
                  off-center inlet grille
 ```
 
-**Use a remote inline fan, not a ceiling-mount housing.** A conventional ceiling fan is a big white box that has to sit *in* the ceiling plane — right in the middle of your clear panel, blocking the daylight you're trying to preserve, and needing structural support the polycarbonate can't provide. An inline fan like the [Panasonic WhisperLine FV-20NLF1](https://www.amazon.com/Panasonic-FV-20NLF1-WhisperLine-Line-6-Inch/dp/B000EDUIX2) mounts in an adjacent joist bay; all that shows at the ceiling is a small grille. Its housing is insulated specifically against condensation and noise, and the motor ends up 8 feet from your head rather than directly above it.
+**Use a remote inline fan, not a ceiling-mount housing.** A conventional ceiling fan is a big white box that has to sit *in* the ceiling plane — right in the middle of your clear panel, blocking the daylight you're trying to preserve, and needing structural support the polycarbonate can't provide. An inline fan like the [Panasonic VTX600L](https://iaq.na.panasonic.com/ventilation/atmosphere-inline-fans/vtx600l-6-inch) mounts in an adjacent joist bay; all that shows at the ceiling is a small grille. The motor ends up 8 feet from your head rather than directly above it. Insulate the duct, and mount the fan so condensation can't run back toward the grille.
 
-**Sizing:** 50 CFM is the code minimum for intermittent bathroom exhaust; ~1 CFM per square foot of floor is the working rule. A light well adds volume the rule doesn't count, so **80–160 CFM** is the target. The FV-20NLF1 is 240 CFM — use a speed control, or step down to the FV-10NLF1 (160 CFM) in the same family.
+**Sizing:** 50 CFM is the code minimum for intermittent bathroom exhaust; ~1 CFM per square foot of floor is the working rule. A light well adds volume the rule doesn't count, so **80–160 CFM** is the target. The VTX600L moves ~257 CFM at 0.2" static pressure, so run it on a speed control. The other option is the 4" VTX400 in the same family.
 
 **Makeup air:** undercut the bathroom door ¾" or fit a grille. Whatever you exhaust has to come back in, or the fan stalls against its own static pressure and the mirror stays foggy.
 
@@ -140,7 +135,7 @@ Two caveats I'll note once and drop, since you've tested it: hard wind-driven ra
 
 ## 5. The Clear Ceiling Panel
 
-Unchanged, and it works better here — since the glass above is fixed, the daylight path is permanent and your panel never interacts with anything that moves.
+It works especially well here — since the glass above is fixed, the daylight path is permanent and your panel never interacts with anything that moves.
 
 **Material: polycarbonate, not acrylic.** Acrylic is cheaper and marginally clearer but brittle, prone to crazing, and worse in a fire. Polycarbonate (Lexan) is effectively unbreakable at this thickness and shrugs off the temperature swing in a light well. Get the **UV-coated** grade — it sits under open sky all day and uncoated polycarbonate yellows.
 
@@ -242,7 +237,7 @@ Put the **sensor** on the roof and the **electronics** in the conditioned space 
 ### Landing the signal indoors
 
 - **No software at all:** run the contact straight to a 24V pilot lamp beside the light switch, and (Path A) in series with the fan.
-- **With Home Assistant:** land it on a [Shelly Plus i4 DC](https://us.shelly.com/products/shelly-plus-i4) — four dry-contact/12–24V DC inputs, WiFi, native HA integration. One device covers the louver sensor with three inputs to spare. Then the reminders, alerts, and logging above are a few lines of automation.
+- **With Home Assistant:** land it on a [Shelly i4 Gen3](https://www.shelly.com/products/shelly-i4-gen3) (or the i4 DC Gen3) — four dry-contact inputs, WiFi, native HA integration. One device covers the louver sensor with three inputs to spare. Then the reminders, alerts, and logging above are a few lines of automation.
 
 ### It stacks with §6 rather than competing
 
@@ -274,7 +269,7 @@ That's the whole system. One transformer, two wires. The transformer's primary l
 ```
    fan switch (120V switched hot) ──► inline fan        (independent)
 
-   louver switch ──── 18/2 down the shaft ──── Shelly Plus i4 DC ──► Home Assistant
+   louver switch ──── 18/2 down the shaft ──── Shelly i4 Gen3 ─────► Home Assistant
                                                 (or a 24V pilot lamp)
 ```
 
@@ -294,7 +289,7 @@ The fan circuit is untouched — a completely ordinary bathroom fan install. The
 
 ### Optional smart controls (either path)
 
-Worth it if you already run Home Assistant. A [Shelly Plus 1 or 1PM](https://us.shelly.com/) on the fan circuit adds:
+Worth it if you already run Home Assistant. A [Shelly 1 or 1PM Gen3](https://www.shelly.com/products/shelly-1pm-gen3) on the fan circuit adds:
 - **Humidity triggering** — fan runs on humidity, not just the wall switch. The upgrade you'd notice daily.
 - **Run-on timer** — keep going 10 minutes after the shower.
 - **Cold-weather logic** — §6: run the fan without opening the louver below ~35°F. §7: prompt you *not* to open it.
@@ -358,7 +353,7 @@ Not because motorizing is wrong — the Belimo does exactly what you originally 
 - **Nothing is stranded.** Add the actuator later and the sensor becomes its position confirmation — or you drop it for the LF24-S's built-in aux switch.
 - **Step 2 of §11 tells you a lot.** If the louver moves sweetly, manual operation is a non-issue and §7 is clearly enough. If it's stiff and awkward even after servicing, that's an argument for motorizing — and also a warning that 35 in-lb may not be enough.
 
-**The rest, unchanged:**
+**The rest:**
 - ¼" UV-coated polycarbonate panel in a removable wood frame, small off-center grille, comfortable grommeted chain slot.
 - Keep the manual chains fully working — essential under §7, still worth it under §6 for summer stack ventilation.
 - Wire the sensor fail-safe: normally open, closing at full travel, so any failure blocks the fan rather than permitting it.
@@ -367,9 +362,9 @@ Not because motorizing is wrong — the Belimo does exactly what you originally 
 
 | Build | Parts |
 |---|---|
-| Path A + §7 sensor interlock (cheapest complete build) | **$300 – $450** |
-| **Path B + §7 sensor (recommended starting point)** | **$400 – $600** |
-| Path B + §6 actuator (the original ask, fully automatic) | $550 – $850 |
+| Path A + §7 sensor interlock (cheapest complete build) | **$240 – $350** |
+| **Path B + §7 sensor (recommended starting point)** | **$330 – $500** |
+| Path B + §6 actuator (the original ask, fully automatic) | $480 – $750 |
 | *Later upgrade from §7 to §6* | +$200 – $330 |
 
 No contractor line item in any of these, if you're comfortable with a hole saw, a duct run, and a 120V circuit.
