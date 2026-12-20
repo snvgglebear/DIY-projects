@@ -128,9 +128,9 @@ Two caveats I'll note once and drop, since you've tested it: hard wind-driven ra
                  off-center inlet grille
 ```
 
-**Use a remote inline fan, not a ceiling-mount housing.** A conventional ceiling fan is a big white box that has to sit *in* the ceiling plane — right in the middle of your clear panel, blocking the daylight you're trying to preserve, and needing structural support the polycarbonate can't provide. An inline fan like the [Panasonic WhisperLine FV-20NLF1](https://www.amazon.com/Panasonic-FV-20NLF1-WhisperLine-Line-6-Inch/dp/B000EDUIX2) mounts in an adjacent joist bay; all that shows at the ceiling is a small grille. Its housing is insulated specifically against condensation and noise, and the motor ends up 8 feet from your head rather than directly above it.
+**Use a remote inline fan, not a ceiling-mount housing.** A conventional ceiling fan is a big white box that has to sit *in* the ceiling plane — right in the middle of your clear panel, blocking the daylight you're trying to preserve, and needing structural support the polycarbonate can't provide. An inline fan like the [Panasonic VTX600L](https://iaq.na.panasonic.com/ventilation/atmosphere-inline-fans/vtx600l-6-inch) (Panasonic's replacement for the discontinued WhisperLine FV-20NLF1) mounts in an adjacent joist bay; all that shows at the ceiling is a small grille. The motor ends up 8 feet from your head rather than directly above it. Insulate the duct, and mount the fan so condensation can't run back toward the grille.
 
-**Sizing:** 50 CFM is the code minimum for intermittent bathroom exhaust; ~1 CFM per square foot of floor is the working rule. A light well adds volume the rule doesn't count, so **80–160 CFM** is the target. The FV-20NLF1 is 240 CFM — use a speed control, or step down to the FV-10NLF1 (160 CFM) in the same family.
+**Sizing:** 50 CFM is the code minimum for intermittent bathroom exhaust; ~1 CFM per square foot of floor is the working rule. A light well adds volume the rule doesn't count, so **80–160 CFM** is the target. The VTX600L moves ~257 CFM at 0.2" static pressure, so run it on a speed control. The other option is the 4" VTX400 in the same family.
 
 **Makeup air:** undercut the bathroom door ¾" or fit a grille. Whatever you exhaust has to come back in, or the fan stalls against its own static pressure and the mirror stays foggy.
 
@@ -242,7 +242,7 @@ Put the **sensor** on the roof and the **electronics** in the conditioned space 
 ### Landing the signal indoors
 
 - **No software at all:** run the contact straight to a 24V pilot lamp beside the light switch, and (Path A) in series with the fan.
-- **With Home Assistant:** land it on a [Shelly Plus i4 DC](https://us.shelly.com/products/shelly-plus-i4) — four dry-contact/12–24V DC inputs, WiFi, native HA integration. One device covers the louver sensor with three inputs to spare. Then the reminders, alerts, and logging above are a few lines of automation.
+- **With Home Assistant:** land it on a [Shelly i4 Gen3](https://www.shelly.com/products/shelly-i4-gen3) (or the i4 DC Gen3; the Plus i4 is discontinued) — four dry-contact inputs, WiFi, native HA integration. One device covers the louver sensor with three inputs to spare. Then the reminders, alerts, and logging above are a few lines of automation.
 
 ### It stacks with §6 rather than competing
 
@@ -274,7 +274,7 @@ That's the whole system. One transformer, two wires. The transformer's primary l
 ```
    fan switch (120V switched hot) ──► inline fan        (independent)
 
-   louver switch ──── 18/2 down the shaft ──── Shelly Plus i4 DC ──► Home Assistant
+   louver switch ──── 18/2 down the shaft ──── Shelly i4 Gen3 ─────► Home Assistant
                                                 (or a 24V pilot lamp)
 ```
 
@@ -294,7 +294,7 @@ The fan circuit is untouched — a completely ordinary bathroom fan install. The
 
 ### Optional smart controls (either path)
 
-Worth it if you already run Home Assistant. A [Shelly Plus 1 or 1PM](https://us.shelly.com/) on the fan circuit adds:
+Worth it if you already run Home Assistant. A [Shelly 1 or 1PM Gen3](https://www.shelly.com/products/shelly-1pm-gen3) on the fan circuit adds:
 - **Humidity triggering** — fan runs on humidity, not just the wall switch. The upgrade you'd notice daily.
 - **Run-on timer** — keep going 10 minutes after the shower.
 - **Cold-weather logic** — §6: run the fan without opening the louver below ~35°F. §7: prompt you *not* to open it.
