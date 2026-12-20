@@ -97,7 +97,6 @@ Higher gain toward a single direction — use when most/all broadcast towers are
 
 | Item | Range | Price | Sources |
 |------|-------|-------|---------|
-| Channel Master CM-4228HD | ~80 miles | $90-$120 | [Channel Master](https://www.channelmaster.com/) |
 | Antennas Direct DB8e | ~70 miles | $90-$110 | [Antennas Direct](https://www.antennasdirect.com/) |
 
 ### Amplified / Preamp Options
@@ -124,7 +123,7 @@ Worth adding if the coax run from mast to TV/tuner exceeds ~50 ft, or measured s
 | 12V PoE Injector | Passive PoE, 12V output | $25-$35 | [Amazon](https://www.amazon.com/s?k=12v+poe+injector) |
 | 12V 20Ah LiFePO4 Battery | BMS protected | $120-$160 | [Battle Born](https://battlebornbatteries.com/) |
 | 100W Solar Panel | Monocrystalline + mount | $80-$120 | [Renogy](https://www.renogy.com/) |
-| 10A MPPT Charge Controller | Temperature sensor included | $60-$90 | [HQST](https://hqstsolar.com/) |
+| 10A MPPT Charge Controller | Temperature sensor included | $60-$90 | [HQST](https://www.hqsolarpower.com/collections/mppt-charge-controllers) |
 
 ### Integrated Solutions
 | Item | Specs | Price | Sources |
@@ -251,8 +250,8 @@ For most users, this configuration provides optimal performance-to-cost ratio:
 
 - [Meshtastic Hardware Documentation](https://meshtastic.org/docs/hardware/)
 - [Meshtastic Antenna Selection Guide](https://meshtastic.org/docs/hardware/antennas/lora-antenna)
-- [Meshtastic Power Management](https://meshtastic.org/docs/configuration/power/)
-- [LoRa Range Calculator](https://www.loraserver.io/lora-range-calculator/)
+- [Meshtastic Power Configuration](https://meshtastic.org/docs/configuration/radio/power/)
+- [Meshtastic Site Planner — coverage/range estimates](https://site.meshtastic.org/)
 - [RabbitEars — OTA broadcast tower lookup](https://www.rabbitears.info/)
 
 ---
@@ -262,8 +261,7 @@ For most users, this configuration provides optimal performance-to-cost ratio:
 | Field | Value |
 |-------|-------|
 | Created | January 2024 |
-| Updated | August 2026 — 18" antenna spacing, 6 ft mast height, digital TV antenna options |
-| Version | 1.1 |
+| Updated | August 2026 |
 | Author | Lumo (Proton AI Assistant) |
 | Format | Markdown (.md) |
 | License | Public Domain / CC0 |
