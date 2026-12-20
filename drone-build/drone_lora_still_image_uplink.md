@@ -1,6 +1,5 @@
 # LoRa Still-Image Uplink (Experimental)
 
-**Version:** 1.0
 **Date:** August 2025
 **Applies to:** `drone_purchase_list.md` §3 (Dual-Band 915MHz Comms System), `drone_build_guide.md` §10 (FPV Capability)
 **Status:** Experimental / DIY — not a parts-list line item, no off-the-shelf support in this build's software stack
@@ -51,6 +50,5 @@ Treat this as a "nice to have if you're already comfortable with companion-compu
 
 ---
 
-**Document Version:** 1.0
 **Last Updated:** August 2025
 **Companion Documents:** `drone_build_guide.md`, `drone_purchase_list.md`, `drone_frame_merge_guide.md`, `drone_kit_alternatives.md`

@@ -3,7 +3,7 @@
 **Build Goal:** Compact camera-capable drone with 3D printed propeller-guard frame, dual-band 915MHz comms (ELRS + LoRa), smartphone/Xbox ground control station
 **Estimated Total:** ~$900–1,250 (depending on smartphone availability); +$135–970 if adding optional FPV (§8); flight-time optimizations in §9 can add or save cost depending on which are chosen
 **Last Updated:** August 2025
-**Note:** Frame cost reduced — owner has a 600×600×600mm printer, so the full caged/ducted frame (all parts) is printed in-house in one job (no outsourced print service needed).
+**Note:** Owner has a 600×600×600mm printer, so the full caged/ducted frame (all parts) is printed in-house in one job (no outsourced print service needed).
 
 ---
 
@@ -30,10 +30,10 @@
 | Qty | Item | Model / Specs | Price | Where to Buy |
 |---|---|---|---|---|
 | 1 | Flight Controller Stack | Holybro Pixhawk 6C (with plastic case) | $220–299 | [Holybro Store](https://holybro.com/products/pixhawk-6c) • [ReadyMadeRC](https://www.readymaderc.com/products/details/86931-holybro-pixhawk-6c-with-plastic-case) • [PyroDrone](https://pyrodrone.com/products/holybro-pixhawk-6c-plastic-case) |
-| 1 | GPS Module | Holybro M8N (budget) or M10 (better accuracy) | $25–45 | [Holybro Store](https://holybro.com/collections/gps) |
+| 1 | GPS Module | Holybro M9N (budget) or M10 (better accuracy) | $25–45 | [Holybro Store](https://holybro.com/collections/gps) |
 | 4 | Motors | T-Motor Velox 2207 1700KV | $22–28 each (~$90–110 set) | [T-Motor Store](https://www.tmotor.com) • [GetFPV](https://www.getfpv.com) |
 | 4 | Motors (endurance alternative — see §9) | T-Motor Velox 2207 ~1400–1500KV | $22–30 each (~$90–120 set) | [T-Motor Store](https://www.tmotor.com) • [GetFPV](https://www.getfpv.com) |
-| 1 | ESC (4-in-1) | 55A BLHeli_32 4-in-1 ESC | $55–75 | [GetFPV](https://www.getfpv.com) • [PyroDrone](https://pyrodrone.com) |
+| 1 | ESC (4-in-1) | 55A AM32 4-in-1 ESC | $55–75 | [GetFPV](https://www.getfpv.com) • [PyroDrone](https://pyrodrone.com) |
 | 8 | Propellers | 5040 tri-blade, 6S-compatible (2 sets, incl. spares) | $8–12/set | [GetFPV](https://www.getfpv.com) • [RaceDayQuads](https://www.racedayquads.com) |
 | 8 | Propellers (endurance alternative — pair with lower-KV motors, see §9) | 5" **bi-blade** (2-blade), pitch ~3.5–4.5" (P/D ≈ 0.7–0.9), 6S-compatible, 2 sets incl. spares. Diameter stays 5" — the duct fixes it. Blade count is the real lever; pitch is a motor-loading match, not an efficiency gain — see build guide §11.2 | $8–14/set | [GetFPV](https://www.getfpv.com) • [RaceDayQuads](https://www.racedayquads.com) |
 | 1 | Power Distribution Board | Matches ESC stack (often bundled) | $0–20 | Bundled with FC stack or [Holybro Store](https://holybro.com) |
@@ -48,7 +48,7 @@
 
 | Qty | Item | Model / Specs | Price | Where to Buy |
 |---|---|---|---|---|
-| 1 | 5" Caged/Ducted Frame — Option A | Replica of the Lumenier QAV-PRO Whoop 5" caged cinewhoop frame; full propeller-guard duct cage; files include STL + STEP + DXF; **gimbal mount:** modular cinema mount, good odds it fits the Holybro A8 Mini — test-fit first | Free–$20 (confirm current price on listing) | [virk3D — Printables](https://www.printables.com/model/1511864-cinewhoop-5-inch-frame-replica-of-lumenier-qav-pro) |
+| 1 | 5" Caged/Ducted Frame — Option A | Replica of the Lumenier QAV-PRO Whoop 5" caged cinewhoop frame; full propeller-guard duct cage; files include STL + STEP + DXF; **gimbal mount:** modular cinema mount, good odds it fits the SIYI A8 Mini — test-fit first | Free–$20 (confirm current price on listing) | [virk3D — Printables](https://www.printables.com/model/1511864-cinewhoop-5-inch-frame-replica-of-lumenier-qav-pro) |
 | 1 | 5" Caged/Ducted Frame — Option B | Same Lumenier QAV-PRO Whoop 5" replica design, independently modeled by a different designer; **gimbal mount:** same modular cinema mount as Option A — test-fit first | ~$57–59 (paid) | [msnikon1995 — Cults3D](https://cults3d.com/en/3d-model/various/frame-cinewhoop-5inch-replica-lumenier-qav-pro-whoop-5-msnikon1995) |
 | 1 | 5" Ducted Frame — Option C | Distinct 3-part ducted 5" frame design (not a Lumenier replica) — **already the leanest part count of the three options here**; designer recommends PETG or ABS for strength (PLA+ also reported to work), TPU for landing feet; **gimbal mount:** none confirmed in the design — see note below | Free | [carnoforge3D — Cults3D](https://cults3d.com/en/3d-model/various/5-inch-fpv-quadcopter-frame-with-duted-props-freebie) |
 | — | Filament | PETG or Nylon-CF, ~500g–1kg depending on which option above you print | $25–60 | [Prusament](https://prusament.com) • [Amazon](https://www.amazon.com) |
@@ -56,7 +56,7 @@
 
 **Subtotal: ~$35–130** (as low as ~$35 if you pick the free Option C; higher if you go with a paid frame file — all parts for any option print together in a single build-plate job on this bed)
 
-> 🎥 **Retaining the gimbal:** the Holybro A8 Mini gimbal (§6) stays in the parts list by default regardless of which frame option you pick. If you go with Option C (no confirmed gimbal mount), print a small custom adapter plate — drilled for the A8 Mini's 4× M2.5×8mm mounting screws on one side and your frame's standoff pattern on the other — using filament already budgeted above. See build guide §3 step 5 for the full note.
+> 🎥 **Retaining the gimbal:** the SIYI A8 Mini gimbal (§6) stays in the parts list by default regardless of which frame option you pick. If you go with Option C (no confirmed gimbal mount), print a small custom adapter plate — drilled for the A8 Mini's 4× M2.5×8mm mounting screws on one side and your frame's standoff pattern on the other — using filament already budgeted above. See build guide §3 step 5 for the full note.
 
 > 🧩 **Fewer, larger parts?** A follow-up search specifically for a 5" *enclosed/ducted cage* design purpose-built with fewer, larger parts (not just Option A/B's usual arms+center+duct split) didn't turn up a real match — the closest hit, ARS-5, is a well-known "few parts" printable 5" frame, but it's an open racing frame without propeller guards, so it doesn't meet this build's enclosed-cage spec and wasn't substituted in. Option C's 3-part count above is already the leanest of the verified enclosed-cage options. If you want fewer parts than that, see `drone_frame_merge_guide.md` for a guide to merging Option A's pieces yourself in CAD (Option A is used there because it includes a STEP file — Option C is STL-only, which is a much less reliable starting point for a boolean merge).
 
@@ -68,7 +68,7 @@
 
 | Qty | Item | Model / Specs | Price | Where to Buy |
 |---|---|---|---|---|
-| 1 | RC Receiver | ExpressLRS (ELRS) 915MHz Nano/Diversity RX | $15–25 | [ExpressLRS-compatible vendors](https://www.expresslrs.org/hardware/) • [GetFPV](https://www.getfpv.com) |
+| 1 | RC Receiver | ExpressLRS (ELRS) 915MHz Nano/Diversity RX | $15–25 | [ExpressLRS hardware selection](https://www.expresslrs.org/hardware/hardware-selection/) • [GetFPV](https://www.getfpv.com) |
 | 1 | RC Transmitter Module | ELRS 915MHz TX module (if not using an existing radio) | $40–60 | [BetaFPV](https://betafpv.com) • [RadioMaster](https://www.radiomasterrc.com) |
 | 1 | Telemetry Radio Pair | MicoAir LR900-F 915MHz LoRa telemetry set (air + ground unit) | $70–90 | [MicoAir Store](https://micoair.com) • [Holybro Store](https://holybro.com) |
 | 1 | Ground-Side LoRa USB Dongle | USB adapter for ground LoRa unit | Included with LR900-F set (or $10–15 separate) | [MicoAir Store](https://micoair.com) |
@@ -100,7 +100,7 @@
 |---|---|---|---|---|
 | 2–3 | Flight Batteries (baseline) | 6S 1300–1500mAh LiPo, 90–100C+ — see §5a for specific models and dimensions | $30–40 each | [GetFPV](https://www.getfpv.com) • [RaceDayQuads](https://www.racedayquads.com) |
 | 2–3 | Flight Batteries (endurance alternative — see §9) | 6S1P Li-ion pack, high-drain 21700 cells (Molicel P45B preferred, P42A acceptable) — see §5b | $60–100 each | [GetFPV](https://www.getfpv.com) • [Amazon](https://www.amazon.com) |
-| 1 | Charger | 6S-capable balance charger with a **Li-ion charge profile** (e.g., ISDT Q6/Q8, SkyRC) — needs XT60 output and JST-XH 7-pin balance support | $40–70 | [GetFPV](https://www.getfpv.com) • [Amazon](https://www.amazon.com) |
+| 1 | Charger | 6S-capable balance charger with a **Li-ion charge profile** (e.g., SkyRC, ToolkitRC) — needs XT60 output and JST-XH 7-pin balance support | $40–70 | [GetFPV](https://www.getfpv.com) • [Amazon](https://www.amazon.com) |
 | 1 | LiPo/Li-ion Safe Bag | Charging/storage safety bag | $8–12 | [Amazon](https://www.amazon.com) |
 
 **Subtotal: ~$75–100 (LiPo baseline, 2 batteries)** — swapping to Li-ion (§9) runs ~$120–200 for 2 packs; add ~$60–100 per extra Li-ion pack vs. ~$35 per extra LiPo pack.
@@ -112,7 +112,6 @@ All three below are 6S1P, XT60 discharge lead, JST-XH 7-pin balance lead. Pick o
 | Model | Capacity / C | Dimensions (L × W × H) | Weight | Energy |
 |---|---|---|---|---|
 | CNHL Black Series 6S 1300mAh | 1300mAh, 100C (130C V2) | 76 × 35 × 47 mm | 230 g (incl. wire + connector) | ~28.9 Wh |
-| Tattu R-Line V3 6S 1300mAh | 1300mAh, 120C | 74 × 36 × 43.5 mm | 218.5 g | ~28.9 Wh |
 | Tattu FunFly 6S 1300mAh | 1300mAh, 100C | 74 × 35 × 45 mm | 225 g | ~28.9 Wh |
 
 **Design envelope for the LiPo bay: 76 × 36 × 47 mm, 205–235 g.** Add 2–3 mm clearance per axis plus strap thickness. A 1500mAh pack in this class runs a few mm longer and ~20–30 g heavier (~33.3 Wh) — if you want the option of either capacity, size the bay to ~82 × 38 × 50 mm.
@@ -149,9 +148,9 @@ All three below are 6S1P, XT60 discharge lead, JST-XH 7-pin balance lead. Pick o
 
 | Qty | Item | Model / Specs | Price | Where to Buy |
 |---|---|---|---|---|
-| 1 | Action Camera | GoPro Session (budget) or DJI Osmo Action (better stabilization) | $150–300 | [GoPro Store](https://gopro.com) • [DJI Store](https://www.dji.com) |
+| 1 | Action Camera | GoPro HERO (budget) or DJI Osmo Action 5 Pro (better stabilization) | $150–300 | [GoPro Store](https://gopro.com) • [DJI Store](https://www.dji.com) |
 | 1 | Camera Mount Bracket | Custom 3D printed mount (STL, printed with frame) | Included in frame filament cost | [Printables](https://printables.com) |
-| 1 (optional) | Gimbal | Holybro A8 Mini 3-axis gimbal | $130–180 | [Holybro Store](https://holybro.com/products/a8-mini) |
+| 1 (optional) | Gimbal | SIYI A8 Mini 3-axis gimbal | $130–180 | [SIYI](https://siyi.biz/en/product/tri-axis-single-camera-gimbal/a8-mini/) • [ReadyMadeRC](https://www.readymaderc.com/products/details/87067-siyi-a8-mini-4k-8mp-ultra-hd-6x-digital-zoom-gimbal-camera) |
 | 1 | MicroSD Card | 64–128GB, U3/V30 rated | $12–20 | [Amazon](https://www.amazon.com) |
 
 **Subtotal: ~$100–340** (higher end includes gimbal; low end assumes gimbal skipped)
@@ -229,6 +228,5 @@ All three below are 6S1P, XT60 discharge lead, JST-XH 7-pin balance lead. Pick o
 
 ---
 
-**Document Version:** 1.7
 **Last Updated:** August 2026
 **Companion Documents:** `drone_build_guide.md`, `drone_frame_merge_guide.md`, `drone_kit_alternatives.md`, `drone_lora_still_image_uplink.md`, `drone_requirements_summary.md`
