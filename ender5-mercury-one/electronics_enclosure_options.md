@@ -36,8 +36,8 @@ the skirt files, and there's a separate feet option you select alongside it.
 
 ### Verified against ZeroG's own repos
 
-docs.zerog.one is egress-blocked from this environment, but **GitHub is reachable**, so the
-questions this section previously left open were answered by reading the source repos directly:
+docs.zerog.one is egress-blocked from this environment, but **GitHub is reachable**, so these
+questions were answered by reading the source repos directly:
 
 | Question | Answer | Evidence |
 |---|---|---|
@@ -381,8 +381,8 @@ Moonraker, Mainsail) and the Octopus is the **MCU** doing motion. The Pi has no 
 KlipperScreen requires an HDMI or DSI panel attached to it. This matters for the keep-or-drop-the-
 TFT35 decision, since dropping it means buying a screen.
 
-The summary's main contribution — the official ZeroG configurator — is now the lead recommendation
-of this document and was missed entirely in the first pass. Its §2 framing was also right in a way
+The summary's main contribution — the official ZeroG configurator — is the lead recommendation
+of this document. Its §2 framing was also right in a way
 the correction above understates: the official enclosure genuinely *is* a base-style design with a
 skirt and feet, which is what the summary was reaching for even though the two models it listed
 under that heading aren't.
