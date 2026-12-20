@@ -77,6 +77,8 @@ nav:
       - Dashboard options: homelab/dashboard_options.md
   - Meshtastic mesh:
       - Bill of materials: meshtastic-mesh/meshtastic_bom.md
+  - Basement dust collection:
+      - Shop vac plan: dust-collection/shop_vac_dust_collection_plan.md
   - Link collection bot:
       - Plan: link-bot/plan.md
 
